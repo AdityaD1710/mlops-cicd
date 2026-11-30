@@ -6,4 +6,4 @@ def test_model_accuracy():
 
     accuracy = train_model()
 
-    assert accuracy >= 0.80
+    assert accuracy >= 1.01
